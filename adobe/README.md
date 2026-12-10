@@ -8,8 +8,6 @@ Design choice:I chose a vertical column chart with summary callouts to isolate n
 
 Training completed: Nov 1, 2026
 
-Training completed: Nov 1, 2026
-
 **Nov 17, 2026 · Product Pitch with Generative AI in Adobe Express** 
 
 Pitch to Renee Castillo, Contact Center Manager at Bear Down Bank: approve the budget for an early replacement batch of non-contactless cards.
@@ -19,3 +17,5 @@ Pitch to Renee Castillo, Contact Center Manager at Bear Down Bank: approve the b
 Toughest objection: "Why 7-12 months?" Slide 4 and 5 answers it: it avoids wasting budget on natural renewals and balances replacement timing and operational priority.
 
 AI use: To find an executive objection in my pitch.
+
+Training completed: Nov 15, 2026
