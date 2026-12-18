@@ -6,7 +6,7 @@ Business Analytics Student, University of Arizona, aiming for a business or data
 
 I tell stories with data that answer business questions: who to target, what to change, and what it's worth. I've used Excel and Tableau to recommend card-replacement batches, target a rewards-card pilot, and pinpoint product categories hurting profit margins.
 
-[Tableau Public]([https://public.tableau.com/app/profile/sovateyprak/vizzes]) · [LinkedIn]([www.linkedin.com/in/sovatey-prak-33a010276])
+[Tableau Public](https://public.tableau.com/app/profile/sovateyprak/vizzes) · [LinkedIn](www.linkedin.com/in/sovatey-prak-33a010276)
 
 ## Featured Work
 
@@ -18,7 +18,7 @@ I tell stories with data that answer business questions: who to target, what to 
 
 **Built with:** Tableau (calculated fields, focus color, maps, scatter plots), Excel
 
-[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/MIS_561_Flex_3_Sovatey_Prak/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/MIS_561_Flex_3_Sovatey_Prak/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### Approve $1,832 to replace 229 non-contactless cards expiring April–September 2027
 
@@ -28,7 +28,7 @@ I tell stories with data that answer business questions: who to target, what to 
 
 **Built with:** Tableau (relationships, calculated fields, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/CardPortfolioReview-ContactlessReadiness_17923977486360/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardPortfolioReview-ContactlessReadiness_17923977486360/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### Mail the Wildcat Rewards pilot to 106 eligible customers in 5 states
 
@@ -38,19 +38,19 @@ I tell stories with data that answer business questions: who to target, what to 
 
 **Built with:** Tableau (relationships, FIXED LOD calculations, parameters, maps, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardsOffer_17930810136820/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardsOffer_17930810136820/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## More Work
 
-- **Account Profitability and Service Tiers** (Southwest Office Solutions): which discount policy should change, and what it's worth. [Tableau Public]([https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900592669070/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
-- **Getting Started with Tableau**: . [Tableau Public]([https://public.tableau.com/views/MIS561TechAccess/Sheet1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
-- **Adobe Express Work Sample and Pitch**: infographic and pitch deck for my own analytics firm. [Click to view]([https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/adobe/prak-product-pitch.pdf.pdf])
+- **Account Profitability and Service Tiers** (Southwest Office Solutions): which discount policy should change, and what it's worth. [Tableau Public](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900592669070/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Getting Started with Tableau**: . [Tableau Public](https://public.tableau.com/views/MIS561TechAccess/Sheet1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Adobe Express Work Sample and Pitch**: infographic and pitch deck for my own analytics firm. [Click to view](https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/adobe/prak-product-pitch.pdf.pdf)
 
 ## Training and Credentials
 
-- **DataCamp Power BI:** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Power BI story on Tableau Public]([https://public.tableau.com/views/PowerBItraining/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+- **DataCamp Power BI:** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Power BI story on Tableau Public](https://public.tableau.com/views/PowerBItraining/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Adobe:** trainings and badges. [Click to view](https://github.com/SovateyPrak/Data-Visualization-Portfolio/tree/main/adobe)
-- **AI Fluency:** Framework & Foundations certificate[Click to see badge]([https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/AI%20Fluency%20Certificate.pdf])
+- **AI Fluency:** Framework & Foundations certificate[Click to see badge](https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/AI%20Fluency%20Certificate.pdf)
 
 ## How I Use AI
 
