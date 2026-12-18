@@ -1,20 +1,57 @@
-# Data-Visualization-Portfolio
-Portfolio of my projects from Data Visualization course: This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express and various AI tools.
+# Sovatey Prak | Data Visualization Portfolio
 
-Initial E-Commerce Profitability Analysis, Develop basic profitability set of dashboards and explain your design , [a link to your published Tableau workbook](https://public.tableau.com/views/MIS_561_Flex_3_Sovatey_Prak/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were to do this again, I would spend more time on exploring different visuals in Tableau.
+## About Me
 
-Account Profitability and Service Tiers, Develop set of dashboards and explain design, [a link to your published Tableau workbook]. (https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900592669070/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were to do it again, I would spend more time on the visuals.
+Business Analytics Student, University of Arizona, aiming for a business or data analyst role.
 
+I tell stories with data that answer business questions: who to target, what to change, and what it's worth. I've used Excel and Tableau to recommend card-replacement batches, target a rewards-card pilot, and pinpoint product categories hurting profit margins.
 
-Introduction to Power BI, September 28th 2026, [a link to your published Tableau workbook](https://public.tableau.com/views/PowerBItraining/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), After completing the Introduction to Power BI course, I found that it is a very powerful tool. Compared to Tableau, I noticed that it is much more convenient when it comes to preprocessing and cleaning data. It allows you to go back and forth between your sheet and see real-time changes. Whereas in Tableau, you are a little more limited, and you have to do all the data cleaning and preprocessing in Excel before uploading it to Tableau. As of right now, I am still going to continue using Excel to clean up my data until I become more proficient in Power BI.
+[Tableau Public]([https://public.tableau.com/app/profile/sovateyprak/vizzes]) · [LinkedIn]([www.linkedin.com/in/sovatey-prak-33a010276])
 
-Introduction to DAX, October 5th 2026, [a link to your published Tableau workbook](https://public.tableau.com/app/profile/sovateyprak/viz/PowerBItraining/PowerBIStory), One number I calculated by hand in Flex 4 was net contribution, which I calculated by subtracting cost to serve from profit. I would build this as a measure in Power BI because it can dynamically recalculate based on the accounts or other filters being analyzed. If the calculation lives in the Power BI model instead of my workbook, Anita and Marcus can quickly view and compare net contributions across different accounts without relying on manually calculated numbers. This would give them a more consistent and flexible way to use the information when making decisions.
+## Featured Work
 
-Data Visualization in Power BI, October 12th 2026, [link to published Tableau workbook](https://public.tableau.com/shared/QNR9TW5N4?:display_count=n&:origin=viz_share_link), I would rebuild the "Labels Yield the Highest Profit Margin Compared to Other Subcategories" bar chart in Power BI. This chart ranks product subcategories by profit percentage from lowest to highest, highlighting negative margins in tables and reaching a 44.42% margin in labels. Using Power BI's conditional formatting on these profit margin fields gives Anita a clearer view of unprofitable subcategories like Tables at a glance. 
-Second, I would rebuild my "Customers We Should Focus On" bubble chart in Power BI. This chart plots customer tiers—Self-Serve, Inside Sales, and Managed—against average revenue to highlight key outliers like Jocasta Rupert and Sean Miller. Using Power BI's scatter plot capabilities and drill-through tooltips lets Marcus immediately pinpoint high-value accounts. 
-When deciding on a tool, the right choice depends on the specific workflow: Excel is best for rapid ad-hoc calculations and fast exploratory data manipulation, Tableau thrives in deep visual data discovery, and Power BI is ideal for secure, enterprise-wide dashboard deployment.
-My primary gap is that I have never run Power BI Desktop against real company data. To close this gap, I will enroll in an advanced enterprise data modeling workshop and complete guided hands-on labs using production-scale corporate datasets.
+### Put Tables on a margin-recovery plan: the only subcategory losing more than 5%
 
-Card Portfolio Review - Contactless Review, Identifying a single batch of non-contactless cards to approve for early replacement using the remaining year-end budget. , [Link to published Tableau workbook](https://public.tableau.com/views/CardPortfolioReview-ContactlessReadiness_17923977486360/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were to do it again, I would spend more time experimenting with different types of charts and practice having one single clear takeaway from the visual. 
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which subcategory to prioritize in the fiscal year margin recovery plan
 
-Card Growth Analysis - Wildcat Rewards Offer, Selecting customers for the Wildcat Rewards pilot, [Link to published Tableau workbook](https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardsOffer_17930810136820/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), If I were to do it again, I would use a dual-axis map to make my visual look cleaner that preserves the U.S. boundaries instead of hiding them entirely, or leave boundary lines that makes it a little distracting.
+**Recommendation:** Prioritize Tables, which has the lowest profit margin of all 17 subcategories (-8.46%) and the largest dollar loss (-$16,937).
+
+**Built with:** Tableau (calculated fields, focus color, maps, scatter plots), Excel
+
+[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/MIS_561_Flex_3_Sovatey_Prak/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+
+### Approve $1,832 to replace 229 non-contactless cards expiring April–September 2027
+
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which cards belong in this quarter's single early-replacement batch
+
+**Recommendation:** Replace the 229 non-contactless cards expiring in 7 to 12 months at $8 per card. Cards expiring within 6 months renew anyway ($10,024 wasted), and cards expiring after 12 months can wait for a future batch.
+
+**Built with:** Tableau (relationships, calculated fields, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/CardPortfolioReview-ContactlessReadiness_17923977486360/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+
+### Mail the Wildcat Rewards pilot to 106 eligible customers in 5 states
+
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which customer group gets the pilot mailing, and how many qualify
+
+**Recommendation:** Mail the 106 eligible customers in California, Florida, New York, Illinois and Pennsylvania to test the offer before mailing all 407 eligible customers.
+
+**Built with:** Tableau (relationships, FIXED LOD calculations, parameters, maps, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public]([https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardsOffer_17930810136820/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+
+## More Work
+
+- **Account Profitability and Service Tiers** (Southwest Office Solutions): which discount policy should change, and what it's worth. [Tableau Public]([https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900592669070/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+- **Getting Started with Tableau**: . [Tableau Public]([https://public.tableau.com/views/MIS561TechAccess/Sheet1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+- **Adobe Express Work Sample and Pitch**: infographic and pitch deck for my own analytics firm. [Click to view]([https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/adobe/prak-product-pitch.pdf.pdf])
+
+## Training and Credentials
+
+- **DataCamp Power BI:** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Power BI story on Tableau Public]([https://public.tableau.com/views/PowerBItraining/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link])
+- **Adobe:** trainings and badges. [Click to view](https://github.com/SovateyPrak/Data-Visualization-Portfolio/tree/main/adobe)
+- **AI Fluency:** Framework & Foundations certificate[Click to see badge]([https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/AI%20Fluency%20Certificate.pdf])
+
+## How I Use AI
+
+I use AI as a fast second opinion: to critique my dashboards against Storytelling with Data principles, tighten my writing and troubleshoot Tableau steps. I don't rely on it for numbers or final decisions. Every figure comes from my own analysis, and I decide which suggestions to keep or reject. 
