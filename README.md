@@ -50,7 +50,7 @@ I tell stories with data that answer business questions: who to target, what to 
 
 - **DataCamp Power BI:** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Power BI story on Tableau Public](https://public.tableau.com/views/PowerBItraining/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Adobe:** trainings and badges. [Click to view](https://github.com/SovateyPrak/Data-Visualization-Portfolio/tree/main/adobe)
-- **AI Fluency:** Framework & Foundations certificate[Click to see badge](https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/AI%20Fluency%20Certificate.pdf)
+- **AI Fluency:** Framework & Foundations certificate. [Click to see badge](https://github.com/SovateyPrak/Data-Visualization-Portfolio/blob/main/AI%20Fluency%20Certificate.pdf)
 
 ## How I Use AI
 
